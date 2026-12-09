@@ -4,6 +4,28 @@ Práctica para clasificador de imágenes de la materia de visión artificial de 
 
 En esta práctica cargamos 30 fotos por clase, siendo mis clases: carrito, celular y peluche. Siendo 90 imágenes en total las que tendrá mi carpeta dataset.
 
+Mi dataset:
+
+-celular
+
+<img width="1687" height="531" alt="image" src="https://github.com/user-attachments/assets/454b0d61-37c2-4dda-9fbf-62ad310b2632" />
+
+-peluche
+
+<img width="1676" height="515" alt="image" src="https://github.com/user-attachments/assets/e34c4b64-4685-4a01-aa95-874b505e1550" />
+
+-carrito
+
+<img width="1683" height="522" alt="image" src="https://github.com/user-attachments/assets/a4ed31a7-1a62-4698-a9d3-1fb9a7881214" />
+
+
+Evaluaciones:
+
+<img width="556" height="435" alt="image" src="https://github.com/user-attachments/assets/b3db9599-5841-4e9c-842c-9d5fd016173b" />
+
+<img width="535" height="438" alt="image" src="https://github.com/user-attachments/assets/5021d998-5091-47e4-9e43-5e8e597fe8fd" />
+
+
 Hice 5 pruebas posteriores con 5 imágenes nuevas, esto con la finalidad de comprobar qué tan exacto es.
 
 Prueba 1.
